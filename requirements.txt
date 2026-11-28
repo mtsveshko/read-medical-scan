@@ -1,0 +1,8 @@
+pydicom>=3.0
+numpy
+Pillow
+
+# Optional: decoders for compressed studies (JPEG-LS, JPEG 2000, RLE).
+# Many clinic exports are compressed; install these if a script reports
+# slices it could not decode.
+#   pip install pylibjpeg pylibjpeg-libjpeg pylibjpeg-openjpeg

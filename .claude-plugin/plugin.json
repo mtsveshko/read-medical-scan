@@ -1,0 +1,10 @@
+{
+  "name": "read-medical-scan",
+  "description": "A skill that makes an AI assistant an independent reader of a medical imaging study: a blind description first, every statement checked against the frames, checks that the pixels are real and that the readers are looking, and one local page as the result. The aim is understanding your own study and asking the doctor better questions - not a diagnosis and not a second opinion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "read-medical-scan contributors"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "medical-imaging", "dicom", "mri", "questions-for-the-doctor", "hallucination"]
+}

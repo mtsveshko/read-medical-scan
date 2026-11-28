@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Medical data never belongs in this repository.
+# Synthetic studies and noise controls are generated on demand, not stored.
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.pkl
+*.pdf
+DICOMDIR
+
+# A report page carries the images of a study inside it.
+*.html
+*.htm
+
+# Local outputs
+out/
+work/
+*.log
