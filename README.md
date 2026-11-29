@@ -211,6 +211,14 @@ patient - not in an issue, not in a pull request, not in a discussion.
 Results on other models, new pitfalls, notes on running the skill with other
 assistants and fixes are welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Stories
+
+Wrote about how you used it - on your blog, on a forum, anywhere? Send the
+link; if it fits the conditions listed in [docs/stories.md](docs/stories.md),
+it goes there. The story stays on
+your page; here there is only the link. Stories where the skill did not help
+are as welcome as the others.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

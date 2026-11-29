@@ -41,6 +41,11 @@ or add a row to [docs/pitfalls.md](docs/pitfalls.md). Say what happened, not
 what you think of the model in general: "on noise it described normal anatomy
 under this prompt", not "model X is unreliable".
 
+**A link to your own write-up.** If you wrote about how you used the skill -
+on your blog, on a forum, anywhere - send the link and it goes into
+[docs/stories.md](docs/stories.md). The story and its details stay on your
+page; the conditions for a link are listed there.
+
 **Notes on running the skill with another assistant**: where the folder goes,
 what had to be said differently, what did not work.
 

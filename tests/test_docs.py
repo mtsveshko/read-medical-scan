@@ -167,6 +167,34 @@ def test_field_report_form_asks_for_words_not_pictures():
         assert question in form
 
 
+STORIES = REPO / "docs" / "stories.md"
+
+
+def test_stories_page_links_out_and_vouches_for_nothing():
+    """Stories live on their authors' own pages. Here there is only a link,
+    and a link is not an endorsement."""
+    text = " ".join(STORIES.read_text(encoding="utf-8").split())
+    assert "written by their authors" in text
+    assert "not an endorsement" in text
+    assert "own study" in text and "not an advertisement" in text
+    assert "did not help" in text, "stories of failure must be invited too"
+    assert "first request" in text, "a link is removed when its author asks"
+
+
+def test_readme_and_contributing_point_at_the_stories_page():
+    readme = README.read_text(encoding="utf-8")
+    assert "## Stories" in readme and "docs/stories.md" in readme
+    assert readme.index("## Tell us how it went") < readme.index("## Stories") < readme.index("## License")
+    assert "docs/stories.md" in (REPO / "CONTRIBUTING.md").read_text(encoding="utf-8")
+
+
+def test_story_link_form_asks_whose_story_it_is():
+    form = (REPO / ".github" / "ISSUE_TEMPLATE" / "story-link.md").read_text(encoding="utf-8")
+    assert "my own study" in form
+    assert "no real patient data" in form
+    assert "Link" in form
+
+
 def test_contributing_puts_a_field_report_first():
     text = (REPO / "CONTRIBUTING.md").read_text(encoding="utf-8")
     looking = text[text.index("## What we are looking for"):]
